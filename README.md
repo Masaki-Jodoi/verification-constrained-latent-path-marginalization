@@ -1,2 +1,1 @@
-# verification-constrained-latent-path-marginalization
-Working note: notation for verifier-filtered LLM generation (EN/JA)
+github.com/Masaki-Jodoi/verification-constrained-latent-path-marginalization/edit/main/README.md
